@@ -21,6 +21,8 @@ This is a practice project created to explore and learn TailwindCSS, a utility-f
 ## Installation & Setup
 
 1. After Cloning the repository run below command:
-   ```npm install
+
+   ```bash
+   npm install
 
    ```
